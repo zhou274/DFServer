@@ -1,0 +1,23 @@
+@GameServer_HostAddress = http://localhost:5057
+
+### Auth
+POST {{GameServer_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "123456",
+  "name": "TestPlayer"
+}
+
+###
+
+POST {{GameServer_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "123456"
+}
+
+###
